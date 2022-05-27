@@ -64,8 +64,8 @@
                         <script>
                             <code>
                                 // "login" is fetched only when the reconciliation task is executed
-                                // after the invitation process is completed and the connection has been
-                                // established by SAML login completion.
+                                // after the invitation process is completed and the linking has been
+                                // established by SAML login.
                                 // After fetching, the value is updated as the userName prefix.
                                 // This setting allows for association with GitHub Teams.
                                 if (login != null) {
