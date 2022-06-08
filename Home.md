@@ -30,8 +30,7 @@ Please check the following points in your GitHub Organization settings.
 
 - Have you enabled SAML auth in your GitHub Organization settings? This connector uses SCIM, but due to GitHub specifications, it cannot be used without enabling SAML auth.
 - Is SAML authentication successful when you run "Test SAML configuration" on GitHub?
-- Does the application for this connector registered with GitHub Apps have "Permissions
- Read and write access to members" permission?
+- Does the application for this connector registered with GitHub Apps have "Read and write access to members" permission?
 
   ![image](https://user-images.githubusercontent.com/28739/172399452-744e7c2e-869e-4dc8-94b8-cadb54116231.png)
 
