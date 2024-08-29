@@ -2,7 +2,7 @@
 
 ## 1. How do I get the detailed to configure the GitHub connector in midpoint?
 
-Please check [Example configuration](../Example-configuration) page.
+Please check [Example configuration](./Example-configuration) page.
 
 ## 2. How do I configure Private Key in midPoint configuration?
 
